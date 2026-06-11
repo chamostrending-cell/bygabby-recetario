@@ -1,0 +1,14 @@
+# Dependencies
+node_modules/
+
+# Vercel
+.vercel/
+
+# Env / secrets — NEVER commit
+.env
+.env.*
+
+# OS / editor
+Thumbs.db
+.DS_Store
+*.log
